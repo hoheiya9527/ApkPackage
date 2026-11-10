@@ -6,7 +6,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_updater.png",
     "name": "应用更新",
 	"unitType": "TV/PHONE",
-    "apkSize": "8.14M",
+    "apkSize": "8.14 MB",
     "desc": "助力应用更新下载，发现优质应用\n更新内容：提升稳定性",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/App_Updater_v1.1.7.apk",
 	"clipboard":""
@@ -18,7 +18,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_tvbox_tk.png",
     "name": "睇TV",
 	"unitType": "TV",
-    "apkSize": "25M",
+    "apkSize": "25 MB",
     "desc": "TV端影视点播及电视直播软件，改自TvBoxTK\n更新内容：修正EPG解析",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/TVBox_tk_mod_hoheiya_1.0.260218.apk",
 	"clipboard":""	
@@ -30,7 +30,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_bbll.png",
     "name": "BBLL",
 	"unitType": "TV",
-    "apkSize": "6.6M",
+    "apkSize": "6.6 MB",
     "desc": "TV端哔哩哔哩第三方客户端BBLL",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/BBLL5.2.apk",
 	"clipboard":""
@@ -42,10 +42,22 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_new_bv.png",
     "name": "new BV",
 	"unitType": "TV",
-    "apkSize": "36.3M",
+    "apkSize": "36.3 MB",
     "desc": "TV端哔哩哔哩第三方客户端New BV定制版本",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/newBV_0.2.261007_release.apk",
 	"clipboard":""
+  },
+   {
+    "versionCode": 130,
+    "versionName": "1.92",
+    "packageName": "app.orchard.tv",
+    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_aerial_tv.png",
+    "name": "TV桌面-Aerial-TV",
+	"unitType": "TV",
+    "apkSize": "3 MB",
+    "desc": "TV端 Android TV 桌面，没有广告，开机自动接管",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/aerial-standard-1.92.apk",
+	"clipboard":""	
   },
   {
     "versionCode": 2180100,
@@ -54,7 +66,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_spotify_tv.png",
     "name": "Spotify for TV",
 	"unitType": "TV",
-    "apkSize": "9.11M",
+    "apkSize": "9.11 MB",
     "desc": "TV端Spotify音乐APP(xapk格式)，可配合手机端使用获取更优体验",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/Spotify_1.118.1.xapk",
 	"clipboard":""
@@ -66,7 +78,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_dangbei.png",
     "name": "当贝市场",
 	"unitType": "TV",
-    "apkSize": "9.1M",
+    "apkSize": "9.1 MB",
     "desc": "TV端应用市场",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/202404/dangbeimarket_5.0.4_307_znds.apk",
 	"clipboard":""
@@ -78,7 +90,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_aida64.png",
     "name": "AIDA64",
 	"unitType": "TV",
-    "apkSize": "5.7M",
+    "apkSize": "5.7 MB",
     "desc": "TV端硬件信息诊断工具",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/202401/AIDA64_1.98.apk",
 	"clipboard":""
@@ -90,7 +102,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_mbox.png",
     "name": "MBox",
 	"unitType": "PHONE",
-    "apkSize": "41M",
+    "apkSize": "41 MB",
     "desc": "Mobile TvBox，竖屏版TVBOX，自修改版本\n更新内容：深度去广",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/MBox_mod_hoheiya_v1.0.7.251103.apk",
 	"clipboard":""	
@@ -102,7 +114,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_easybox.png",
     "name": "EasyBox",
     "unitType": "PHONE",
-    "apkSize": "43.1M",
+    "apkSize": "43.1 MB",
     "desc": "竖屏版TVBOX，支持影视点播及电视直播，需配合订阅源配置后使用\n[已停更，建议使用 MBox]",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/202310/EasyBox_231028_130_sign.apk",
 	"clipboard":""
@@ -114,7 +126,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_qingmusic.png",
     "name": "青听音乐",
     "unitType": "PHONE",
-    "apkSize": "26.2M",
+    "apkSize": "26.2 MB",
     "desc": "国内在线音乐平台聚合APP，集搜索、试听、下载功能\n长按复制音源链接以导入APP使用",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/qingmusic_1.2.2.apk",
 	"clipboard":"https://13413.kstore.space/QingMusic/music.json"
@@ -126,7 +138,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_spotify_phone.png",
     "name": "Spotify",
     "unitType": "PHONE",
-    "apkSize": "96M",
+    "apkSize": "96 MB",
     "desc": "Spotify音乐平台移动端客户端，官方原版，结合'团团分身'+'ReVanced Xposed Spotify'可破，详情长按复制访问查看",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/Spotify_9.1.20.277.xapk",
 	"clipboard":"https://www.123pan.com/s/ZZb5Vv-tsOL3"
@@ -138,19 +150,19 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_clash_meta.png",
     "name": "Clash Meta for Android",
     "unitType": "PHONE",
-    "apkSize": "24.3M",
+    "apkSize": "24.3 MB",
     "desc": "代理工具，支持更新的协议如hysteria2，需配置订阅源使用",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/cmfa-2.11.20-meta-arm64-v8a-release.apk",
 	"clipboard":"https://github.tbap.top/https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/all.yaml"
   },
   {
     "versionCode": 205012,
-    "versionName": "2.5.12.premium",
+    "versionName": "2.5.12.premiu MB",
     "packageName": "com.github.kr328.clash",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_clash.png",
     "name": "Clash for Android",
     "unitType": "PHONE",
-    "apkSize": "10.2M",
+    "apkSize": "10.2 MB",
     "desc": "代理工具，需配置订阅源使用[终版]",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/cfa-2.5.12-premium-arm64-v8a-release.apk",
 	"clipboard":"https://github.tbap.top/https://raw.githubusercontent.com/hoheiya9527/clashSelf/main/clash_self.json"
@@ -162,7 +174,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_share.png",
     "name": "Share",
     "unitType": "PHONE",
-    "apkSize": "17.5M",
+    "apkSize": "17.5 MB",
     "desc": "新浪微博第三方客户端，简约。\n[终版]",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/Share.apk",
 	"clipboard":""
@@ -170,11 +182,11 @@
    {
     "versionCode": 58,
     "versionName": "3.3.6",
-    "packageName": "com.guoshi.httpcanary.premium",
+    "packageName": "com.guoshi.httpcanary.premiu MB",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_httpcanary.png",
     "name": "HttpCanary",
     "unitType": "PHONE",
-    "apkSize": "5.43M",
+    "apkSize": "5.43 MB",
     "desc": "抓包工具，可用于完成Share微博三方应用的高级版激活\n相关激活教程说明可长按此处进行复制链接并粘贴至浏览器访问查看",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/202406/HttpCanary_3.3.6.apk",
 	"clipboard":"https://www.123pan.com/s/ZZb5Vv-HaXL3.html"
@@ -186,7 +198,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_fakelocation.png",
     "name": "Fake Location",
     "unitType": "PHONE",
-    "apkSize": "21.1M",
+    "apkSize": "21.1 MB",
     "desc": "Fake Location",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/Fake_Location.apk",
 	"clipboard":""
@@ -198,7 +210,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_gkd.png",
     "name": "GKD",
     "unitType": "PHONE",
-    "apkSize": "5.36M",
+    "apkSize": "5.36 MB",
     "desc": "辅助工具，GKD(搞快点)跳过APP的广告，可用于替代李跳跳。\n使用时需添加规则订阅，长按此项可复制使用订阅链接(目前版本仍耗电较高)",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/gkd-v1.9.3.apk",
 	"clipboard":"https://registry.npmmirror.com/@aisouler/gkd_subscription/latest/files/dist/AIsouler_gkd.json5"
@@ -210,7 +222,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_litt.png",
     "name": "李跳跳",
     "unitType": "PHONE",
-    "apkSize": "3.05M",
+    "apkSize": "3.05 MB",
     "desc": "辅助工具，可用于自动跳过APP的首屏广告。\n[终版]",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/230824/LTT_2.2.apk",
 	"clipboard":"https://github.tbap.top/https://raw.githubusercontent.com/743859910/LiTiaoTiao_Custom_Rules/master/LiTiaotiao_Custom_Rules.txt"
@@ -222,7 +234,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_tieba.png",
     "name": "贴吧 Lite",
     "unitType": "PHONE",
-    "apkSize": "10.2M",
+    "apkSize": "10.2 MB",
     "desc": "百度贴吧第三方客户端\n[终版]。",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/202402/TieBa_Lite4.0.0-beta.1+2885b2a.390100.apk",
 	"clipboard":""
@@ -234,7 +246,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_speedtest.png",
     "name": "SpeedTest",
     "unitType": "PHONE",
-    "apkSize": "22.3M",
+    "apkSize": "22.3 MB",
     "desc": "网络测速软件",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/Speedtest.apk",
 	"clipboard":""
@@ -246,7 +258,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_sai.png",
     "name": "SAI",
     "unitType": "PHONE",
-    "apkSize": "29.5M",
+    "apkSize": "29.5 MB",
     "desc": "Split APKs Installer，手机APK安装或备份（提取任意APK，或Split Apks导出重命名xapk）",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/SAI-4.5.apk",
 	"clipboard":""
@@ -258,7 +270,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_ttfs.png",
     "name": "团团分身",
     "unitType": "PHONE",
-    "apkSize": "29.5M",
+    "apkSize": "29.5 MB",
     "desc": "叠加下方Revanced_Xposed_Spotify可破原版Spotify",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/MochiCloner_v2.6.9.apk",
 	"clipboard":""
@@ -270,7 +282,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_xpose.png",
     "name": "ReVanced Xposed Spotify",
     "unitType": "PHONE",
-    "apkSize": "1.2M",
+    "apkSize": "1.2 MB",
     "desc": "一个模块插件，叠加上方团团分身可破原版Spotify",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/ReVanced_Xposed_Spotify_v251227.apk",
 	"clipboard":"https://www.123pan.com/s/ZZb5Vv-tsOL3"
@@ -282,7 +294,7 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_xpose.png",
     "name": "SbotiXP",
     "unitType": "PHONE",
-    "apkSize": "1.2M",
+    "apkSize": "1.2 MB",
     "desc": "又一个模块插件，叠加上方团团分身可破原版Spotify",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/SbotiXP.apk",
 	"clipboard":""
