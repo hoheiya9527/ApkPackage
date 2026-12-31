@@ -24,18 +24,6 @@
 	"clipboard":""	
   },
   {
-    "versionCode": 126,
-    "versionName": "1.5.2",
-    "packageName": "com.V2.blb5",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_bbll.png",
-    "name": "BBLL",
-	"unitType": "TV",
-    "apkSize": "6.6 MB",
-    "desc": "TV端哔哩哔哩第三方客户端BBLL",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/BBLL5.2.apk",
-	"clipboard":""
-  },
-  {
     "versionCode": 261007,
     "versionName": "0.2.261007",
     "packageName": "com.hoheiya.newbv",
@@ -120,28 +108,16 @@
 	"clipboard":""
   },
   {
-    "versionCode": 14,
-    "versionName": "1.2.2",
+    "versionCode": 26,
+    "versionName": "1.4.2",
     "packageName": "com.qingmusic.changqing",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_qingmusic.png",
     "name": "青听音乐",
     "unitType": "PHONE",
-    "apkSize": "26.2 MB",
+    "apkSize": "49.2 MB",
     "desc": "国内在线音乐平台聚合APP，集搜索、试听、下载功能\n长按复制音源链接以导入APP使用",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/qingmusic_1.2.2.apk",
+    "downloadUrl": "https://github.tbap.top/https://github.com/kejichangqing/QingMusic/releases/download/v1.4.2/QingMusic-v1.4.2-arm-release.apk",
 	"clipboard":"https://13413.kstore.space/QingMusic/music.json"
-  },
-  {
-    "versionCode": 137373606,
-    "versionName": "9.1.16.1450",
-    "packageName": "com.spotify.music",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_spotify_phone.png",
-    "name": "Spotify",
-    "unitType": "PHONE",
-    "apkSize": "96 MB",
-    "desc": "Spotify音乐平台移动端客户端，官方原版，结合'团团分身'+'ReVanced Xposed Spotify'可破，详情长按复制访问查看",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/Spotify_9.1.20.277.xapk",
-	"clipboard":"https://www.123pan.com/s/ZZb5Vv-tsOL3"
   },
   {
     "versionCode": 211020,
@@ -154,18 +130,6 @@
     "desc": "代理工具，支持更新的协议如hysteria2，需配置订阅源使用",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/cmfa-2.11.20-meta-arm64-v8a-release.apk",
 	"clipboard":"https://github.tbap.top/https://raw.githubusercontent.com/shuaidaoya/FreeNodes/main/nodes/all.yaml"
-  },
-  {
-    "versionCode": 205012,
-    "versionName": "2.5.12.premiu MB",
-    "packageName": "com.github.kr328.clash",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_clash.png",
-    "name": "Clash for Android",
-    "unitType": "PHONE",
-    "apkSize": "10.2 MB",
-    "desc": "代理工具，需配置订阅源使用[终版]",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/cfa-2.5.12-premium-arm64-v8a-release.apk",
-	"clipboard":"https://github.tbap.top/https://raw.githubusercontent.com/hoheiya9527/clashSelf/main/clash_self.json"
   },
   {
     "versionCode": 925,
@@ -202,18 +166,6 @@
     "desc": "Fake Location",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/0719/Fake_Location.apk",
 	"clipboard":""
-  },
-  {
-    "versionCode": 52,
-    "versionName": "1.9.3",
-    "packageName": "li.songe.gkd",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_gkd.png",
-    "name": "GKD",
-    "unitType": "PHONE",
-    "apkSize": "5.36 MB",
-    "desc": "辅助工具，GKD(搞快点)跳过APP的广告，可用于替代李跳跳。\n使用时需添加规则订阅，长按此项可复制使用订阅链接(目前版本仍耗电较高)",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/gkd-v1.9.3.apk",
-	"clipboard":"https://registry.npmmirror.com/@aisouler/gkd_subscription/latest/files/dist/AIsouler_gkd.json5"
   },
   {
     "versionCode": 3,
@@ -262,41 +214,5 @@
     "desc": "Split APKs Installer，手机APK安装或备份（提取任意APK，或Split Apks导出重命名xapk）",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/SAI-4.5.apk",
 	"clipboard":""
-  },
-  {
-    "versionCode": 2512231,
-    "versionName": "2.6.9",
-    "packageName": "com.jy.x.separation.manager",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_ttfs.png",
-    "name": "团团分身",
-    "unitType": "PHONE",
-    "apkSize": "29.5 MB",
-    "desc": "叠加下方Revanced_Xposed_Spotify可破原版Spotify",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/MochiCloner_v2.6.9.apk",
-	"clipboard":""
-  },
-  {
-    "versionCode": 33,
-    "versionName": "251227",
-    "packageName": "ukas.hmo.uf",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_xpose.png",
-    "name": "ReVanced Xposed Spotify",
-    "unitType": "PHONE",
-    "apkSize": "1.2 MB",
-    "desc": "一个模块插件，叠加上方团团分身可破原版Spotify",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/ReVanced_Xposed_Spotify_v251227.apk",
-	"clipboard":"https://www.123pan.com/s/ZZb5Vv-tsOL3"
-  },
-  {
-    "versionCode": 1,
-    "versionName": "1.0",
-    "packageName": "com.spotify.sbotixp",
-    "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_xpose.png",
-    "name": "SbotiXP",
-    "unitType": "PHONE",
-    "apkSize": "1.2 MB",
-    "desc": "又一个模块插件，叠加上方团团分身可破原版Spotify",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/SbotiXP.apk",
-	"clipboard":""
-  }  
+  }
 ]
