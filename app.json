@@ -1,14 +1,14 @@
 [
    {
-    "versionCode": 21,
-    "versionName": "1.1.8",
+    "versionCode": 22,
+    "versionName": "1.1.9",
     "packageName": "com.hoheiya.appupdater",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_updater.png",
     "name": "应用更新",
 	"unitType": "TV/PHONE",
-    "apkSize": "8.45 MB",
-    "desc": "助力应用更新下载，发现优质应用\n更新内容：重构应用更新体验，全新界面与图标，新增统一应用仓库、下载安装状态管理与设置中心",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/App_Updater_v1.1.8.apk",
+    "apkSize": "8.49 MB",
+    "desc": "助力应用更新下载，发现优质应用\n更新内容：新增局域网安装，支持网页上传 APK / XAPK 并自动调起安装；优化应用详情页下载按钮布局与更新源设置；同步更新应用图标",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/App_Updater_v1.1.9.apk",
 	"clipboard":""
   },
   {
