@@ -30,8 +30,8 @@
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_new_bv.png",
     "name": "new BV",
 	"unitType": "TV",
-    "apkSize": "35.7 MB",
-    "desc": "TV端哔哩哔哩第三方客户端New BV定制版本\n更新内容：同步上游 v1.2.0–v1.2.1（弹幕屏蔽、直播 HDR、播放器稳定性与网络优化），修复顶栏 Tab 触屏切换与分集名称显示",
+    "apkSize": "35.8 MB",
+    "desc": "TV端哔哩哔哩第三方客户端New BV定制版本\n更新内容：修复播放器控制栏与设置菜单触屏点击、图标居中与控件尺寸；修复搜索历史/日志页触屏点击；关于页移除版本检查与 GitHub 链接",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/newBV_0.2.270101_release.apk",
 	"clipboard":""
   },
