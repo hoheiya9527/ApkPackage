@@ -1,26 +1,26 @@
 [
    {
-    "versionCode": 20,
-    "versionName": "1.1.7",
+    "versionCode": 21,
+    "versionName": "1.1.8",
     "packageName": "com.hoheiya.appupdater",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_updater.png",
     "name": "应用更新",
 	"unitType": "TV/PHONE",
-    "apkSize": "8.14 MB",
-    "desc": "助力应用更新下载，发现优质应用\n更新内容：提升稳定性",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/App_Updater_v1.1.7.apk",
+    "apkSize": "8.45 MB",
+    "desc": "助力应用更新下载，发现优质应用\n更新内容：重构应用更新体验，全新界面与图标，新增统一应用仓库、下载安装状态管理与设置中心",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/App_Updater_v1.1.8.apk",
 	"clipboard":""
   },
   {
     "versionCode": 1,
-    "versionName": "1.0.260218",
+    "versionName": "1.0.270101",
     "packageName": "com.github.tvbox.osc.tk.l",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_tvbox_tk.png",
     "name": "睇TV",
 	"unitType": "TV",
-    "apkSize": "25 MB",
-    "desc": "TV端影视点播及电视直播软件，改自TvBoxTK\n更新内容：修正EPG解析",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/TVBox_tk_mod_hoheiya_1.0.260218.apk",
+    "apkSize": "49.6 MB",
+    "desc": "TV端影视点播及电视直播软件，改自TvBoxTK\n更新内容：升级播放器内核(FSPlayer/Media3)，移除阿里播放器，修复HDR画面异常、拖动定位超时及部分在线源无法播放问题",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/TVBox_tk_mod_hoheiya_1.0.270101.apk",
 	"clipboard":""	
   },
   {
@@ -85,14 +85,14 @@
   },
    {
     "versionCode": 2,
-    "versionName": "1.0.7.251103",
+    "versionName": "1.0.7.270101",
     "packageName": "com.github.tvbox.osc.p",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_mbox.png",
     "name": "MBox",
 	"unitType": "PHONE",
-    "apkSize": "41 MB",
-    "desc": "Mobile TvBox，竖屏版TVBOX，自修改版本\n更新内容：深度去广",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2025/MBox_mod_hoheiya_v1.0.7.251103.apk",
+    "apkSize": "56.8 MB",
+    "desc": "Mobile TvBox，竖屏版TVBOX，自修改版本\n更新内容：升级播放器内核(FSPlayer/Media3)，移除阿里播放器，修复HDR画面异常、拖动定位超时及部分在线源无法播放问题",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/MBox_mod_hoheiya_v1.0.7.270101.apk",
 	"clipboard":""	
   },
   {
