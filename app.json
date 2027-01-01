@@ -19,20 +19,20 @@
     "name": "睇TV",
 	"unitType": "TV",
     "apkSize": "49.6 MB",
-    "desc": "TV端影视点播及电视直播软件，改自TvBoxTK\n更新内容：升级播放器内核(FSPlayer/Media3)，移除阿里播放器，修复HDR画面异常、拖动定位超时及部分在线源无法播放问题",
+    "desc": "TV端影视点播及电视直播软件，改自TvBoxTK\n更新内容：升级播放器内核(FSPlayer/Media3)，移除阿里播放器，修复HDR画面异常、拖动定位超时及部分在线源无法播放问题\n PC版本已推出",
     "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/TVBox_tk_mod_hoheiya_1.0.270101.apk",
-	"clipboard":""	
+	"clipboard":"https://url.asia/tvbox"	
   },
   {
-    "versionCode": 261007,
-    "versionName": "0.2.261007",
+    "versionCode": 270101,
+    "versionName": "0.2.270101",
     "packageName": "com.hoheiya.newbv",
     "icon": "https://cdn.jsdelivr.net/gh/hoheiya9527/ApkPackage@main/icon/icon_new_bv.png",
     "name": "new BV",
 	"unitType": "TV",
-    "apkSize": "36.3 MB",
-    "desc": "TV端哔哩哔哩第三方客户端New BV定制版本",
-    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2026/newBV_0.2.261007_release.apk",
+    "apkSize": "35.7 MB",
+    "desc": "TV端哔哩哔哩第三方客户端New BV定制版本\n更新内容：同步上游 v1.2.0–v1.2.1（弹幕屏蔽、直播 HDR、播放器稳定性与网络优化），修复顶栏 Tab 触屏切换与分集名称显示",
+    "downloadUrl": "https://github.tbap.top/https://github.com/hoheiya9527/ApkPackage/releases/download/2027/newBV_0.2.270101_release.apk",
 	"clipboard":""
   },
    {
